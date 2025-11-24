@@ -1,0 +1,44 @@
+login admin 
+user : admin@travel.com 
+pass : password
+
+login penumpang
+user: user@travel.com
+pass : password
+
+link login: http://travel-app.test/
+
+github : https://github.com/0xHamz/travel-app
+
+Laravel 11
+PHP ≥ 8.1
+Composer
+Node.js & npm
+Database: sqlite
+Herd
+
+git clone https://github.com/0xHamz/travel-app.git
+cd travel-app
+
+composer install
+npm install
+npm run dev
+cp .env.example .env
+
+DB_CONNECTION=sqlite
+
+php artisan migrate
+
+
+resources/views/
+├─ layouts/app.blade.php        # Layout utama
+├─ auth/login.blade.php         # View login
+├─ auth/register.blade.php      # View register
+├─ pemesanans/index.blade.php   # Riwayat pemesanan
+├─ profile/index.blade.php      # Profile penumpang
+app/Models/
+├─ Pemesanan.php                # Model pemesanan
+├─ User.php                     # Model user
+app/Http/Controllers/
+├─ PemesananController.php      # Controller pemesanan
+├─ ProfileController.php        # Controller profile
